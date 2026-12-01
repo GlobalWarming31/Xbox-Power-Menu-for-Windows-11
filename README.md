@@ -4,13 +4,18 @@ A lightweight, controller-navigable Xbox One-style power overlay for Windows 11.
 <img width="530" height="508" alt="image" src="https://github.com/user-attachments/assets/4326cece-885a-4635-bc4a-48dce989ee66" />
 
 Features
+
 •	Console-Style Dark Overlay: Clean, full-screen dimmed UI inspired by the Xbox One power menu.
+
 •	Native Controller Support: Reads XInput directly (xinput1_4.dll, xinput9_1_0.dll, or xinput1_3.dll)—no third-party controller mappers required to navigate the menu.
+
 o	D-Pad Up/Down or Left Thumbstick: Navigate options
 o	A Button: Confirm selection
 o	B Button: Cancel and close menu
 o	Full keyboard support (Up, Down, Enter, Esc) is also included.
+
 •	Smart Power State Detection: Automatically queries powercfg /a on launch and only displays power modes (Sleep, Hibernate) that are actually supported and enabled on your PC.
+
 •	Single-File Portable Script: Runs from a single .bat file with no external executables or installers needed.
 
 

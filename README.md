@@ -10,8 +10,11 @@ Features
 •	Native Controller Support: Reads XInput directly (xinput1_4.dll, xinput9_1_0.dll, or xinput1_3.dll)—no third-party controller mappers required to navigate the menu.
 
 o	D-Pad Up/Down or Left Thumbstick: Navigate options
+
 o	A Button: Confirm selection
+
 o	B Button: Cancel and close menu
+
 o	Full keyboard support (Up, Down, Enter, Esc) is also included.
 
 •	Smart Power State Detection: Automatically queries powercfg /a on launch and only displays power modes (Sleep, Hibernate) that are actually supported and enabled on your PC.

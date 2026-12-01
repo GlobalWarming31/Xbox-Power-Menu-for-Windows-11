@@ -17,11 +17,14 @@ o	Full keyboard support (Up, Down, Enter, Esc) is also included.
 • Quick Start
 1.	Download XboxPowerMenu.bat and save it anywhere on your PC (e.g., C:\Scripts\XboxPowerMenu.bat).
 2.	Double-click XboxPowerMenu.bat to test the menu.
+
 Optional: Launch with the Xbox Guide Button
 To make pressing the center Xbox button on your controller open the menu just like on a console:
+
 Step 1: Disable the Default Game Bar Shortcut
 1.	Open Windows Settings (Win + I) and go to Gaming > Game Bar.
 2.	Turn Off Allow your controller to open Game Bar.
+
 Step 2: Bind the Xbox Button (Choose One)
 •	Using AutoHotkey v2 (Recommended):
 1.	Install AutoHotkey v2.

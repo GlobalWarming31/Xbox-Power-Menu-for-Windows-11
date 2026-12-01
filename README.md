@@ -29,6 +29,8 @@ Step 2: Bind the Xbox Button (Choose One)
 vk07::Run '"C:\Scripts\XboxPowerMenu.bat"', , "Hide"
 
 3.	Press Win + R, run shell:startup, and drop the .ahk file inside so it runs automatically at login.
+
+
 •	Using Steam:
 1.	Add XboxPowerMenu.bat to Steam via Games > Add a Non-Steam Game to My Library.
 2.	Open Steam > Settings > Controller > Guide Button Chord Layout and bind the Guide Button to launch the shortcut.

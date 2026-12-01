@@ -12,7 +12,9 @@ o	B Button: Cancel and close menu
 o	Full keyboard support (Up, Down, Enter, Esc) is also included.
 •	Smart Power State Detection: Automatically queries powercfg /a on launch and only displays power modes (Sleep, Hibernate) that are actually supported and enabled on your PC.
 •	Single-File Portable Script: Runs from a single .bat file with no external executables or installers needed.
-Quick Start
+
+
+• Quick Start
 1.	Download XboxPowerMenu.bat and save it anywhere on your PC (e.g., C:\Scripts\XboxPowerMenu.bat).
 2.	Double-click XboxPowerMenu.bat to test the menu.
 Optional: Launch with the Xbox Guide Button

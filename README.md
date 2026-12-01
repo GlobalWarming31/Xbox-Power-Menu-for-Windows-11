@@ -1,5 +1,8 @@
 Xbox Power Menu for Windows 11
 A lightweight, controller-navigable Xbox One-style power overlay for Windows 11. Built as a single, zero-dependency hybrid Batch/PowerShell script, it lets you shut down, restart, sleep, or hibernate your PC directly from your couch using an Xbox controller.
+
+<img width="530" height="508" alt="image" src="https://github.com/user-attachments/assets/4326cece-885a-4635-bc4a-48dce989ee66" />
+
 Features
 •	Console-Style Dark Overlay: Clean, full-screen dimmed UI inspired by the Xbox One power menu.
 •	Native Controller Support: Reads XInput directly (xinput1_4.dll, xinput9_1_0.dll, or xinput1_3.dll)—no third-party controller mappers required to navigate the menu.
